@@ -33,6 +33,6 @@ window.REPORTAGES = [
    { cat: "École", title: "Dérives sectaires", date: "2026",
     text: "En février, Auréalia A. est mise en examen, soupçonnée d'être une gourelle. Devant notre caméra, c'est la première fois qu'une victime présumée accepte de témoigner à la télévision.", video: "videos/Sectes.mp4" },
 
-   { cat: "Actualité", title: "Port du casque obligatoire pour les trotinettes à Villeurbanne", date: "2026",
-    text: "Villeurbanne est devenue la première commune de la Métropole de Lyon à imposer le port du casque obligatoire à trotinette.", video: "videos/Trotts.mp4" },
+   { cat: "Actualité", title: "Un aqueduc devenu repaire de biodiversité", date: "2026",
+    text: "Dans l'ancienne capitale des Gaules, l'un des 4 aqueducs qui alimentait la cité en eau s'est mué en repaire pour la biodiversité.", video: "videos/Aqueduc.mp4" },
 ];
